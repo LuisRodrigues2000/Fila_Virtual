@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FilaVirtual.Application/FilaVirtual.Application.csproj" />
+    <Project Path="src/FilaVirtual.Desktop/FilaVirtual.Desktop.csproj" />
+    <Project Path="src/FilaVirtual.Domain/FilaVirtual.Domain.csproj" />
+    <Project Path="src/FilaVirtual.Infrastructure/FilaVirtual.Infrastructure.csproj" />
+    <Project Path="src/FilaVirtual.Web/FilaVirtual.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FilaVirtual.Tests/FilaVirtual.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compilação
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Testes
+TestResults/
+*.trx
+coverage/
+
+# Banco de dados local
+*.mdf
+*.ldf
+
+# Configurações sensíveis
+appsettings.Development.json
+appsettings.Local.json
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+*.tmp
+*.log
+*.cache
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
